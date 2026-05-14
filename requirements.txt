@@ -1,0 +1,23 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+streamlit>=1.37.0
+python-dotenv>=1.0.1
+pydantic>=2.8.0
+python-multipart>=0.0.9
+
+# LangChain, RAG, and vector store
+langchain>=0.2.14
+langchain-community>=0.2.12
+langchain-openai>=0.1.22
+langchain-groq>=0.1.9
+chromadb>=0.5.5
+sentence-transformers>=3.0.1
+
+# Speech-to-text and text-to-speech
+openai-whisper>=20231117
+edge-tts>=6.1.12
+
+# Audio utilities
+pydub>=0.25.1
+soundfile>=0.12.1
+
